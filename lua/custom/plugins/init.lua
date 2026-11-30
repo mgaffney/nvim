@@ -127,7 +127,37 @@ return {
 			end,
 
 		},
-	}
+	},
+
+	{
+		"pankrashin/vim-rex-navigator",
+		main = "vim-rex-navigator",
+		cond = function() return (vim.env.REX_BIN_DIR or "") ~= "" end,
+		opts = {
+			focus = false,
+			move = false,
+			resize = false,
+			close = false,
+		},
+		keys = {
+			{ "<C-h>", "<cmd>RexFocusLeft<cr>", mode = { "n", "t" } },
+			{ "<C-j>", "<cmd>RexFocusDown<cr>", mode = { "n", "t" } },
+			{ "<C-k>", "<cmd>RexFocusUp<cr>", mode = { "n", "t" } },
+			{ "<C-l>", "<cmd>RexFocusRight<cr>", mode = { "n", "t" } },
+
+			{ "<C-S-h>", "<cmd>RexMoveLeft<cr>", mode = { "n", "t" } },
+			{ "<C-S-j>", "<cmd>RexMoveDown<cr>", mode = { "n", "t" } },
+			{ "<C-S-k>", "<cmd>RexMoveUp<cr>", mode = { "n", "t" } },
+			{ "<C-S-l>", "<cmd>RexMoveRight<cr>", mode = { "n", "t" } },
+
+			{ "<C-M-h>", "<cmd>RexResizeLeft<cr>", mode = { "n", "t" } },
+			{ "<C-M-j>", "<cmd>RexResizeDown<cr>", mode = { "n", "t" } },
+			{ "<C-M-k>", "<cmd>RexResizeUp<cr>", mode = { "n", "t" } },
+			{ "<C-M-l>", "<cmd>RexResizeRight<cr>", mode = { "n", "t" } },
+
+			{ "<M-w>", "<cmd>confirm quit<cr>", mode = { "n", "t" } },
+		},
+	},
 
 }
 

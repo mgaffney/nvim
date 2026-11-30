@@ -440,6 +440,7 @@ require("lazy").setup({
   "tmux-plugins/vim-tmux",
   {
     "christoomey/vim-tmux-navigator",
+    cond = function() return (vim.env.TMUX or "") ~= "" end,
     event = "VimEnter",
     config = function()
       vim.cmd([[
