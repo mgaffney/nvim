@@ -394,6 +394,7 @@ require("lazy").setup({
   "github/copilot.vim",
   {
     "junegunn/vim-easy-align",
+    lazy = false,
     keys = {
       { "yga", "<Plug>(EasyAlign)", silent = true, desc = "Align [a]round" },
       { "ga",  "<Plug>(EasyAlign)", mode = "x",    silent = true,          desc = "Align [a]round" },
