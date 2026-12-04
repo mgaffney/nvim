@@ -569,7 +569,7 @@ endif
 
       vim.keymap.set("n", "<leader>ff", function()
         builtin.find_files({
-          no_ignore = true,
+          find_command = { "rg", "--files", "--hidden", "--no-ignore", "--glob", "!.git/" },
         })
       end, { desc = "[F]ind [F]iles" })
 
